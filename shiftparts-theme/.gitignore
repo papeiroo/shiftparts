@@ -1,0 +1,18 @@
+# WordPress
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
